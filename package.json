@@ -1,0 +1,7 @@
+{
+  "name": "khabarshort",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Short news cards from trusted Indian & global publishers (direct RSS, no third-party aggregator)",
+  "engines": { "node": ">=18" }
+}
